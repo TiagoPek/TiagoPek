@@ -43,8 +43,8 @@ Site de divulgação e cadastramento do projeto social chamado Sementes da Baixa
 <br>
 📧 Email: tiago.pek@gmail.com
 
-💼 LinkedIn: https://www.linkedin.com/in/tiago-antunes-237015318/
+💼 LinkedIn: <a href="https://www.linkedin.com/in/tiago-antunes-237015318/">Tiago Figueiredo</a>
 
-🐙 GitHub: https://github.com/TiagoPek
+🐙 GitHub:  <a href="https://github.com/TiagoPek">Tiago Figueiredo</a>
 <br>
 <br>
