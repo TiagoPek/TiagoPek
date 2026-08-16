@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-Olá, eu sou Tiago Antunes,
+Olá, eu sou Tiago Figueiredo,
 Apaixonado por tecnologia, programação e desenvolvimento de sistemas.
 
 <strong>Sobre mim.</strong>
